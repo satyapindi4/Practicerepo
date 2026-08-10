@@ -1,0 +1,15 @@
+{
+	"name": "PracticeGitHubDataFactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "94a53c01-0e95-491f-b293-bfc0a2556311",
+		"tenantId": "37c354b2-85b0-47f5-b222-07b48d774ee3"
+	}
+}
